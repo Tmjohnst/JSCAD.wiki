@@ -1,1 +1,1 @@
-# Line Polygon
+# Line Polygon Tool
